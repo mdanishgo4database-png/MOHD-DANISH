@@ -1,0 +1,2 @@
+node scripts/apply-config.mjs
+python3 serve.py
